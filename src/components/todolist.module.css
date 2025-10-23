@@ -1,0 +1,11 @@
+.todoList {
+  list-style-type: none;
+  padding: 2rem;
+  width: 50%;
+  margin: 0 auto;
+  margin-top: 20px;
+  background-color: white;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
